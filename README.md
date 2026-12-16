@@ -122,7 +122,7 @@ always shown. A path you type in is always used and shown.
 | **Devices** | `dv_proc_extended_permissions` | Devices this app may read: add the supply pump's device | none |
 | **Command Channel** | `command_channel` | Where commands are published | `io_commands` |
 | **Settings Channel** | `settings_channel` | Whose aggregate carries the settings and the schedule | `control_settings` |
-| **Subscription** | `dv_proc_subscriptions` | Channels the app is invoked on | `io_state`, `ui_cmds`, `io_commands`, `tag_values` |
+| **Subscription** | `dv_proc_subscriptions` | Channels the app is invoked on | `io_state:onmessagecreate`, `ui_cmds`, `io_commands`, `tag_values` |
 | **Schedule** | `dv_proc_schedules` | How often unconfirmed commands and the schedule's progress are re-checked | `rate(5 minutes)` |
 | **Simulate Controller (demo)** | `demo_simulate_controller` | For demos only, with no edge controller connected: schedules count as accepted by the controller at once and their progress shows as reported, not estimated | `false` |
 

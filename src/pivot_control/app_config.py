@@ -462,7 +462,7 @@ class PivotControlConfig(config.Schema):
         advanced=True,
     )
     subscription = ManySubscriptionConfig(
-        default=["io_state", "ui_cmds", "io_commands", "tag_values"],
+        default=["io_state:onmessagecreate", "ui_cmds", "io_commands", "tag_values"],
         description=(
             "Channels this app is invoked on: the input paths' channel(s), ui_cmds for the "
             "controls, the Command Channel for replies and tag_values for the angle."
